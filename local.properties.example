@@ -1,0 +1,12 @@
+## This file is a template for local.properties
+# Copy this file to local.properties and add your actual values
+#
+# This file should *NOT* be checked into Version Control Systems,
+# as it contains information specific to your local configuration.
+
+# Location of the Android SDK
+sdk.dir=/path/to/your/Android/sdk
+
+# Sentry Configuration
+# Get your DSN from https://sentry.io/settings/projects/<your-project>/keys/
+SENTRY_DSN=https://your-sentry-dsn-here@sentry.io/your-project-id
